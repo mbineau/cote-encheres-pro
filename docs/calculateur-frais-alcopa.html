@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculateur Frais Alcopa Auction 2026 (TTC, Cirano, Live &amp; Enchère Max)</title>
+  <meta name="description" content="Calculateur gratuit des frais Alcopa Auction en 2026 : commission acheteur 14,40 % TTC (min. 360 €), frais de dossier avec ou sans Cirano (225 € / 140 €), Live (+45 €) et enchère maximale conseillée." />
+  <link rel="canonical" href="https://mbineau.github.io/cote-encheres-pro/calculateur-frais-alcopa.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Calculateur Frais Alcopa Auction 2026 — Coût réel TTC &amp; Enchère Max" />
+  <meta property="og:description" content="Simulez le coût réel TTC d'un véhicule sur Alcopa Auction (14,40 % min. 360 €, Cirano, Live) et votre enchère marteau maximale." />
+  <meta property="og:url" content="https://mbineau.github.io/cote-encheres-pro/calculateur-frais-alcopa.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Calculateur Frais Alcopa Auction",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "url": "https://mbineau.github.io/cote-encheres-pro/calculateur-frais-alcopa.html",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quels sont les frais acheteur sur Alcopa Auction en 2026 ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sur une vente standard frais en sus, Alcopa applique 14,40 % TTC d'honoraires de vente (avec un minimum de 360 € TTC pour les adjudications inférieures à 2 500 €), plus les frais de dossier (225 € TTC avec garantie Cirano ou 140 € TTC sans Cirano) et 45 € TTC si vous enchérissez sur Alcopa Live."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle différence entre « Frais inclus » (Web Flash) et « Frais en sus » sur Alcopa ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les ventes Web Flash « Frais inclus » affichent directement le prix total TTC sans commission d'adjudication ni frais de dossier en plus, contrairement aux ventes aux enchères classiques « Frais en sus »."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">€</span>
+        <span>Enchères Auto <strong>Pro</strong></span>
+      </a>
+      <nav class="nav-links">
+        <a href="calculateur-frais-alcopa.html">Frais Alcopa</a>
+        <a href="calculateur-frais-interencheres.html">Frais Interenchères</a>
+        <a href="moteurs-a-eviter-encheres.html">Moteurs à éviter</a>
+        <a href="index.html#tarifs">Extension Pro</a>
+      </nav>
+      <a class="btn btn-sm btn-primary" href="index.html#tarifs">Essai Gratuit</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom:32px">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Accueil</a> / <span>Calculateur Frais Alcopa Auction</span>
+        </div>
+        <h1>Calculateur de frais Alcopa Auction (TTC &amp; Enchère Max)</h1>
+        <p class="hero-sub">Calculez en 1 seconde le coût total réel d'un véhicule adjugé sur Alcopa Auction : commission 14,40 % TTC (minimum 360 €), frais de dossier Cirano/standard, Alcopa Live et plafond d'enchère selon votre marge cible.</p>
+
+        <div class="calc-grid" data-calc="alcopa">
+          <form class="calc-form" onsubmit="return false;">
+            <div class="field-row">
+              <div class="field">
+                <label for="alc-bid">Enchère ou mise à prix (€)</label>
+                <input id="alc-bid" type="number" min="0" step="100" value="7000" />
+              </div>
+              <div class="field">
+                <label for="alc-fee-mode">Régime de la vente</label>
+                <select id="alc-fee-mode">
+                  <option value="en_sus" selected>Frais en sus (Enchères)</option>
+                  <option value="inclus">Frais inclus (Web Flash)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="alc-live">Canal d'enchère</label>
+                <select id="alc-live">
+                  <option value="alcopa_live" selected>Alcopa Live (+45 €)</option>
+                  <option value="salle">En salle / sur place (0 €)</option>
+                  <option value="interencheres">Via Interenchères Live (+80 €)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="alc-repair">Budget réparations / CT (€)</label>
+                <input id="alc-repair" type="number" min="0" step="50" value="400" />
+              </div>
+            </div>
+
+            <label class="check-row">
+              <input id="alc-cirano" type="checkbox" checked />
+              <span>Inclure la garantie / dossier Cirano (225 € TTC au lieu de 140 €)</span>
+            </label>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="alc-market">Cote marché estimée (€)</label>
+                <input id="alc-market" type="number" min="0" step="100" value="11000" />
+                <small>AutoScout24, Leboncoin, La Centrale</small>
+              </div>
+              <div class="field">
+                <label for="alc-margin">Marge brute souhaitée (%)</label>
+                <input id="alc-margin" type="number" min="0" max="60" step="1" value="20" />
+                <small>Par défaut : 20 % sous la cote</small>
+              </div>
+            </div>
+          </form>
+
+          <div class="calc-output">
+            <div class="calc-kpis">
+              <div class="calc-kpi">
+                <small>Coût total réel TTC</small>
+                <div class="calc-total" id="out-total">8 678 €</div>
+              </div>
+              <div class="calc-kpi accent">
+                <small>Enchère max conseillée</small>
+                <div class="calc-total" id="out-max-bid">7 100 €</div>
+              </div>
+            </div>
+
+            <div id="out-verdict" class="calc-verdict good">Sous votre plafond.</div>
+
+            <div class="calc-breakdown">
+              <div class="calc-row"><span>Honoraires vente (14,40 % · min. 360 €)</span><strong id="out-adj">1 008 €</strong></div>
+              <div class="calc-row"><span>Frais de dossier (Cirano / standard)</span><strong id="out-dossier">225 €</strong></div>
+              <div class="calc-row"><span>Frais Live</span><strong id="out-live">45 €</strong></div>
+              <div class="calc-row"><span>Total des frais Alcopa TTC</span><strong id="out-fees">1 278 €</strong></div>
+              <div class="calc-row"><span>Budget remise en état / CT</span><strong id="out-repair">400 €</strong></div>
+            </div>
+
+            <a class="btn btn-primary" style="width:100%;padding:11px 14px" href="index.html#tarifs">Automatiser ce calcul sur chaque fiche Alcopa →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Barème détaillé des frais Alcopa Auction (TTC)</h2>
+        <div class="table-wrap">
+          <table class="seo-table">
+            <thead>
+              <tr>
+                <th>Poste de frais</th>
+                <th>Montant TTC</th>
+                <th>Condition d'application</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Honoraires d'adjudication</strong></td>
+                <td><strong>14,40 % TTC</strong> (12 % HT)</td>
+                <td>Enchères à partir de 2 500 € (Frais en sus)</td>
+              </tr>
+              <tr>
+                <td><strong>Minimum de perception</strong></td>
+                <td><strong>360 € TTC</strong> (300 € HT)</td>
+                <td>Toute adjudication strictement inférieure à 2 500 €</td>
+              </tr>
+              <tr>
+                <td><strong>Dossier + Garantie Cirano</strong></td>
+                <td><strong>225 € TTC</strong></td>
+                <td>Option protection / gestion administrative standard</td>
+              </tr>
+              <tr>
+                <td><strong>Dossier standard (sans Cirano)</strong></td>
+                <td><strong>140 € TTC</strong></td>
+                <td>Si véhicule hors Cirano ou professionnel</td>
+              </tr>
+              <tr>
+                <td><strong>Alcopa Live / Enchère internet</strong></td>
+                <td><strong>45 € TTC</strong></td>
+                <td>Enchère passée en ligne (0 € en salle, 80 € via Interenchères)</td>
+              </tr>
+              <tr>
+                <td><strong>Ventes Web Flash (« Frais inclus »)</strong></td>
+                <td><strong>0 € en sus</strong></td>
+                <td>Le prix affiché sur le lot Web Flash intègre déjà les frais</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>3 exemples chiffrés Alcopa (Frais en sus + Cirano + Live)</h2>
+        <div class="cards-3">
+          <article class="card">
+            <h3>Petit budget : adjugée 2 000 €</h3>
+            <p>Sous 2 500 €, le forfait minimum s'applique : 360 € d'honoraires + 225 € Cirano + 45 € Live = <strong>630 € de frais</strong>, soit <strong>2 630 € TTC</strong> (+31,5 %).</p>
+          </article>
+          <article class="card">
+            <h3>Milieu de gamme : adjugée 7 000 €</h3>
+            <p>1 008 € (14,40 %) + 225 € Cirano + 45 € Live = <strong>1 278 € de frais</strong>, soit <strong>8 278 € TTC</strong> avant éventuelles réparations CT.</p>
+          </article>
+          <article class="card">
+            <h3>Véhicule récent : adjugée 12 000 €</h3>
+            <p>1 728 € (14,40 %) + 225 € Cirano + 45 € Live = <strong>1 998 € de frais</strong>, soit <strong>13 998 € TTC</strong> clé en main.</p>
+          </article>
+        </div>
+
+        <div class="cta-banner" style="margin-top:32px">
+          <div>
+            <h3>Marre de sortir la calculette sur chaque lot ?</h3>
+            <p class="muted" style="margin:4px 0 0">L'extension <strong>Alcopa Cote</strong> (Firefox &amp; Chrome) calcule automatiquement la cote occasion, les frais exacts, le CT PDF et votre enchère max directement sur alcopa-auction.fr.</p>
+          </div>
+          <a class="btn btn-primary btn-lg" href="index.html#tarifs">Installer l'extension</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Enchères Auto Pro — Outil indépendant non affilié à Alcopa Auction ou Interenchères.</span>
+      <div class="footer-links">
+        <a href="calculateur-frais-alcopa.html">Calculateur Alcopa</a>
+        <a href="calculateur-frais-interencheres.html">Calculateur Interenchères</a>
+        <a href="moteurs-a-eviter-encheres.html">Moteurs à éviter</a>
+        <a href="privacy.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="calculator.js"></script>
+</body>
+</html>

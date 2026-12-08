@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculateur Frais Interenchères Voiture 2026 (Judiciaire 14,28 % vs Volontaire &amp; Live)</title>
+  <meta name="description" content="Calculateur gratuit des frais acheteur Interenchères Véhicules : vente judiciaire (14,28 % TTC) vs vente volontaire (14,4 % à 18 %), frais Interenchères Live (+72 € TTC), dossier étude et enchère marteau max." />
+  <link rel="canonical" href="https://mbineau.github.io/cote-encheres-pro/calculateur-frais-interencheres.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Calculateur Frais Interenchères Véhicules 2026 — Judiciaire vs Volontaire" />
+  <meta property="og:description" content="Calculez votre prix de revient réel sur Interenchères (14,28 % judiciaire vs taux volontaire + 72 € Live) et votre enchère marteau maximale." />
+  <meta property="og:url" content="https://mbineau.github.io/cote-encheres-pro/calculateur-frais-interencheres.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Calculateur Frais Interenchères Véhicules",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "url": "https://mbineau.github.io/cote-encheres-pro/calculateur-frais-interencheres.html",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quel est le montant des frais judiciaires sur Interenchères ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En vente judiciaire en France, les honoraires légaux réglementés sont fixés à 14,28 % TTC (11,90 % HT + TVA). Si vous enchérissez à distance via Interenchères Live véhicules, il faut ajouter 72 € TTC (60 € HT), ainsi que d'éventuels frais de dossier propres à l'étude."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quels sont les frais d'une vente volontaire sur Interenchères ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En vente volontaire, chaque maison de ventes fixe son propre barème, généralement compris entre 14,4 % et 18 % TTC (souvent autour de 16,8 % TTC), plus 72 € TTC pour l'enchère Live et d'éventuels frais de dossier."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">€</span>
+        <span>Enchères Auto <strong>Pro</strong></span>
+      </a>
+      <nav class="nav-links">
+        <a href="calculateur-frais-alcopa.html">Frais Alcopa</a>
+        <a href="calculateur-frais-interencheres.html">Frais Interenchères</a>
+        <a href="moteurs-a-eviter-encheres.html">Moteurs à éviter</a>
+        <a href="index.html#tarifs">Extension Pro</a>
+      </nav>
+      <a class="btn btn-sm btn-primary" href="index.html#tarifs">Essai Gratuit</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom:32px">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Accueil</a> / <span>Calculateur Frais Interenchères</span>
+        </div>
+        <h1>Calculateur de frais Interenchères Véhicules (Judiciaire vs Volontaire)</h1>
+        <p class="hero-sub">Calculez instantanément votre coût réel clé en main sur Interenchères selon le régime de la vente (Judiciaire 14,28 % TTC ou Volontaire), les frais Live véhicules (+72 € TTC) et votre enchère marteau maximale.</p>
+
+        <div class="calc-grid" data-calc="interencheres">
+          <form class="calc-form" onsubmit="return false;">
+            <div class="field-row">
+              <div class="field">
+                <label for="ie-bid">Enchère marteau visée (€)</label>
+                <input id="ie-bid" type="number" min="0" step="100" value="8000" />
+              </div>
+              <div class="field">
+                <label for="ie-fee-mode">Type de vente</label>
+                <select id="ie-fee-mode">
+                  <option value="judiciaire" selected>Judiciaire (14,28 % TTC réglementé)</option>
+                  <option value="volontaire">Volontaire (taux de l'étude)</option>
+                  <option value="inclus">Frais inclus (0 % en sus)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="ie-vol-rate">Taux vente volontaire (% TTC)</label>
+                <input id="ie-vol-rate" type="number" min="0" max="35" step="0.1" value="16.8" />
+                <small>Actif uniquement en vente volontaire</small>
+              </div>
+              <div class="field">
+                <label for="ie-dossier">Frais de dossier étude (€)</label>
+                <input id="ie-dossier" type="number" min="0" step="10" value="0" />
+                <small>Ex : 0 €, 90 € ou 150 € selon l'étude</small>
+              </div>
+            </div>
+
+            <label class="check-row">
+              <input id="ie-live" type="checkbox" checked />
+              <span>Enchère à distance via Interenchères Live (+72 € TTC)</span>
+            </label>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="ie-repair">Budget remise en état / CT (€)</label>
+                <input id="ie-repair" type="number" min="0" step="50" value="400" />
+              </div>
+              <div class="field">
+                <label for="ie-market">Cote marché estimée (€)</label>
+                <input id="ie-market" type="number" min="0" step="100" value="12100" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="ie-margin">Marge brute souhaitée sous cote (%)</label>
+              <input id="ie-margin" type="number" min="0" max="60" step="1" value="20" />
+            </div>
+          </form>
+
+          <div class="calc-output">
+            <div class="calc-kpis">
+              <div class="calc-kpi">
+                <small>Coût total réel TTC</small>
+                <div class="calc-total" id="out-total">9 614 €</div>
+              </div>
+              <div class="calc-kpi accent">
+                <small>Marteau max conseillé</small>
+                <div class="calc-total" id="out-max-bid">8 000 €</div>
+              </div>
+            </div>
+
+            <div id="out-verdict" class="calc-verdict good">Sous votre plafond.</div>
+
+            <div class="calc-breakdown">
+              <div class="calc-row"><span>Taux appliqué (<strong id="out-rate">14,28 %</strong>)</span><strong id="out-adj">1 142 €</strong></div>
+              <div class="calc-row"><span>Frais de dossier étude</span><strong id="out-dossier">0 €</strong></div>
+              <div class="calc-row"><span>Frais Interenchères Live véhicules</span><strong id="out-live">72 €</strong></div>
+              <div class="calc-row"><span>Total des frais Interenchères TTC</span><strong id="out-fees">1 214 €</strong></div>
+              <div class="calc-row"><span>Budget remise en état / CT</span><strong id="out-repair">400 €</strong></div>
+            </div>
+
+            <a class="btn btn-primary" style="width:100%;padding:11px 14px" href="index.html#tarifs">Automatiser sur chaque fiche Interenchères →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Judiciaire vs Volontaire : différences de frais et pièges à vérifier</h2>
+        <div class="table-wrap">
+          <table class="seo-table">
+            <thead>
+              <tr>
+                <th>Régime de vente</th>
+                <th>Taux acheteur TTC</th>
+                <th>Frais additionnels fréquents</th>
+                <th>Points de vigilance</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Vente Judiciaire</strong></td>
+                <td><strong>14,28 % TTC</strong> (11,90 % HT)</td>
+                <td>+72 € TTC Live (60 € HT)</td>
+                <td>Souvent vendu en l'état : vérifier mention <em>NON ROULANT</em>, <em>SANS CARTE GRISE</em> (FIV), clé unique</td>
+              </tr>
+              <tr>
+                <td><strong>Vente Volontaire</strong></td>
+                <td><strong>14,4 % à 18 % TTC</strong> (souvent 16,8 %)</td>
+                <td>+72 € TTC Live + parfois 90 à 180 € dossier</td>
+                <td>Lire les conditions particulières de l'étude commissaire-priseur avant l'enchère</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="cta-banner" style="margin-top:32px">
+          <div>
+            <h3>Lisez les Contrôles Techniques PDF et la cote en 1 clic sur Interenchères</h3>
+            <p class="muted" style="margin:4px 0 0"><strong>Interenchères Cote</strong> détecte automatiquement le régime Judiciaire/Volontaire, lit les PDF de CT (<code>docs.prod-indb.io</code>), signale les véhicules non roulants et calcule la cote occasion.</p>
+          </div>
+          <a class="btn btn-primary btn-lg" href="index.html#tarifs">Découvrir l'extension</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Enchères Auto Pro — Outil indépendant non affilié à Alcopa Auction ou Interenchères.</span>
+      <div class="footer-links">
+        <a href="calculateur-frais-alcopa.html">Calculateur Alcopa</a>
+        <a href="calculateur-frais-interencheres.html">Calculateur Interenchères</a>
+        <a href="moteurs-a-eviter-encheres.html">Moteurs à éviter</a>
+        <a href="privacy.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="calculator.js"></script>
+</body>
+</html>
