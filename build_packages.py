@@ -132,7 +132,11 @@ def _validate_zip(zip_path: Path, browser: str) -> None:
             sw = (manifest.get("background") or {}).get("service_worker")
             assert sw and sw in names, f"{zip_path.name}: missing Chrome service_worker {sw}"
         else:
-            assert (manifest.get("browser_specific_settings") or {}).get("gecko", {}).get("id"), f"{zip_path.name}: missing gecko id"
+            gecko = (manifest.get("browser_specific_settings") or {}).get("gecko") or {}
+            assert gecko.get("id"), f"{zip_path.name}: missing gecko id"
+            assert (gecko.get("data_collection_permissions") or {}).get("required"), (
+                f"{zip_path.name}: missing gecko.data_collection_permissions.required"
+            )
             for sc in (manifest.get("background") or {}).get("scripts") or []:
                 assert sc in names, f"{zip_path.name}: missing background script {sc}"
 
