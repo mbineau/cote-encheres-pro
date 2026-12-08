@@ -30,7 +30,7 @@ URL Politique de Confidentialité : `https://mbineau.github.io/cote-encheres-pro
   - `https://www.autoscout24.fr/*`, `https://occasion.largus.fr/*`, `https://www.paruvendu.fr/*` : récupération directe des annonces comparables publiques pour calculer la cote marché médiane.
   - `https://www.leboncoin.fr/*`, `https://www.lacentrale.fr/*` : script passif activé uniquement lorsque l'utilisateur ouvre un lien de comparaison généré par l'extension pour synchroniser les prix visibles.
   - `https://s3.eu-west-3.amazonaws.com/*` : téléchargement direct du PDF de Contrôle Technique du lot consulté (fonctionnalité Pro).
-  - `https://api.lemonsqueezy.com/*` : validation de la clé de licence Pro saisie par l'utilisateur.
+  - `https://api.polar.sh/*` : validation de la clé de licence Pro saisie par l'utilisateur.
 
 ---
 
@@ -58,4 +58,4 @@ URL Politique de Confidentialité : `https://mbineau.github.io/cote-encheres-pro
   - `https://www.autoscout24.fr/*`, `https://occasion.largus.fr/*`, `https://www.paruvendu.fr/*` : recherche d'annonces comparables publiques.
   - `https://www.leboncoin.fr/*`, `https://www.lacentrale.fr/*` : synchronisation passive sur l'onglet ouvert par l'utilisateur.
   - `https://docs.prod-indb.io/*` : lecture du PDF de Contrôle Technique joint au lot Interenchères (fonctionnalité Pro).
-  - `https://api.lemonsqueezy.com/*` : activation et validation de la clé de licence Pro.
+  - `https://api.polar.sh/*` : activation et validation de la clé de licence Pro.

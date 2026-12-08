@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  // Collez ici vos liens Lemon Squeezy dès création du produit dans le dashboard
+  // Collez ici vos Checkout Links Polar.sh dès création des 3 produits dans votre dashboard Polar
   const CHECKOUT_CONFIG = {
     monthly: '',
     annual: '',
