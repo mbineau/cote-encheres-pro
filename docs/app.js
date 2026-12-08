@@ -1,11 +1,11 @@
 (function () {
   'use strict';
 
-  // Collez ici vos Checkout Links Polar.sh dès création des 3 produits dans votre dashboard Polar
+  // Checkout Links Polar.sh en production (organisation MBI)
   const CHECKOUT_CONFIG = {
-    monthly: '',
-    annual: '',
-    lifetime: '',
+    monthly: 'https://buy.polar.sh/polar_cl_8j8R3nQUZl7iDtEwSiD3VRX8RGNcXHIQEbteE1lD8aP',
+    annual: 'https://buy.polar.sh/polar_cl_est1pLpWRMGpPlNbdIAIQfxWvycs5RTinUSc64e8Ykt',
+    lifetime: 'https://buy.polar.sh/polar_cl_RERhGJwoPXuvmpwK55cAxZ6SXgrHh9oRYCfch36J5R2',
     contactEmail: ''
   };
 
