@@ -127,6 +127,7 @@ def _validate_zip(zip_path: Path, browser: str) -> None:
         assert "manifest.json" in names, f"{zip_path.name}: missing manifest.json"
         manifest = json.loads(zf.read("manifest.json").decode("utf-8"))
         assert len(manifest.get("name", "")) <= 45, f"{zip_path.name}: manifest name exceeds 45 chars"
+        assert len(manifest.get("description", "")) <= 132, f"{zip_path.name}: manifest description exceeds 132 chars"
 
         if browser == "chrome":
             assert "browser_specific_settings" not in manifest, f"{zip_path.name}: chrome must omit gecko settings"
