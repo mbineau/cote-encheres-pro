@@ -2,3 +2,9 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+monitoring/.env
+monitoring/config.json
+monitoring/manual_metrics.json
+monitoring/latest.json
+monitoring/history.csv
+monitoring/REPORT.md

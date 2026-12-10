@@ -12,17 +12,19 @@ URL Politique de Confidentialité : `https://mbineau.github.io/cote-encheres-pro
 - **Catégorie** : Productivité / Shopping (AMO: *Shopping* / CWS: *Shopping* ou *Productivity*)
 - **Description détaillée** :
   ```text
-  Alcopa Cote affiche directement sur chaque page catalogue et chaque fiche véhicule d'alcopa-auction.fr :
+  Alcopa Cote aide les acheteurs et marchands automobiles à évaluer chaque véhicule directement sur alcopa-auction.fr.
 
-  • Cote marché normalisée en temps réel (AutoScout24.fr, L'Argus Occasion, ParuVendu + synchronisation en 1 clic de vos onglets Leboncoin & La Centrale).
-  • Calcul exact du coût réel TTC (Frais inclus Web Flash vs Frais en sus 14,40 % min. 360 €, garantie Cirano, frais Live).
-  • Calcul inverse de l'enchère maximale conseillée selon votre marge cible.
-  • Alertes instantanées de vigilance moteur (1.2 PureTech, 1.2 TCe, 1.5 BlueHDi, 1.6 THP, 1.0 EcoBoost, BMW N47, Ingenium, BMP6/ETG6) + vignette Crit'Air.
-  • Lecture automatique du PDF Contrôle Technique avec estimation des réparations (tarif Pro vs DIY) et détection d'anomalie kilométrique.
-  • Suivi de lots favoris, notes personnelles et export CSV Excel/Sheets.
+  Fonctionnalités principales :
+  • Cote marché normalisée en temps réel à partir d'annonces comparables françaises, avec synchronisation optionnelle de vos onglets de recherche.
+  • Calcul exact du coût réel TTC selon le barème applicable (ventes frais inclus ou frais en sus, option de garantie et frais de vente en ligne).
+  • Calcul inverse de l'enchère maximale conseillée en fonction de votre marge cible.
+  • Alertes de vigilance fiabilité sur les motorisations et boîtes connues à risque, avec indication de la vignette Crit'Air.
+  • Lecture automatique du Contrôle Technique PDF avec estimation des travaux (tarif atelier ou fait soi-même) et contrôle de cohérence kilométrique.
+  • Suivi de lots favoris, prise de notes par véhicule et export CSV pour tableur.
 
-  Version Gratuite : badges instantanés illimités, 5 estimations par jour, 3 favoris.
-  Version Pro (clé de licence unique valable aussi sur Interenchères Cote) : estimations illimitées, lecture auto CT PDF, sync Leboncoin/La Centrale, pastilles catalogue et export CSV.
+  Offre Freemium :
+  • Version Gratuite : alertes de vigilance illimitées, 5 estimations par jour et 3 favoris.
+  • Version Pro : estimations illimitées, lecture automatique du CT PDF, synchronisation des onglets de recherche, indicateurs sur le catalogue et export CSV. Une clé de licence unique fonctionne également sur l'extension compagnon Interenchères Cote.
   ```
 - **Justifications des permissions (Chrome Web Store / AMO Review)** :
   - `storage` : sauvegarde locale des réglages utilisateur, favoris, notes de lots, cache des estimations (30 min) et état de licence local. Aucune donnée n'est envoyée sur un serveur tiers d'analytics.
@@ -41,16 +43,17 @@ URL Politique de Confidentialité : `https://mbineau.github.io/cote-encheres-pro
 - **Catégorie** : Shopping / Productivity
 - **Description détaillée** :
   ```text
-  Interenchères Cote analyse automatiquement les véhicules sur interencheres.com/vehicules :
+  Interenchères Cote accompagne les acheteurs et professionnels sur les fiches véhicules du site interencheres.com.
 
-  • Cote occasion multi-sources (AutoScout24.fr, L'Argus, ParuVendu + sync 1 clic Leboncoin & La Centrale) avec filtrage strict modèle/carrosserie et normalisation km/âge.
-  • Barème exact des frais : détection automatique Judiciaire (14,28 % TTC) vs Volontaire (taux de l'étude) + frais Live (+72 € TTC) + frais de dossier.
-  • Calcul inverse de l'enchère marteau maximale conseillée + simulateur en direct.
-  • Lecture automatique du Contrôle Technique PDF (docs.prod-indb.io) avec chiffrage Pro vs DIY et alerte kilométrage.
-  • Alertes critiques (NON ROULANT, BATTERIE HS, SANS CARTE GRISE, moteurs sensibles) et pastilles vert/orange/rouge sur les ventes.
-  • Favoris, notes par lot et export CSV.
+  Fonctionnalités principales :
+  • Estimation de la cote occasion en temps réel à partir d'annonces comparables françaises avec filtrage modèle/carrosserie et ajustement selon le kilométrage et l'âge.
+  • Calcul exact des frais selon le régime détecté automatiquement (vente judiciaire ou vente volontaire, frais de vente en ligne et frais de dossier).
+  • Calcul inverse de l'enchère marteau maximale conseillée avec simulateur interactif.
+  • Lecture automatique du Contrôle Technique PDF avec estimation des réparations et vérification de l'historique kilométrique.
+  • Alertes sur les points critiques de la fiche (véhicule non roulant, batterie défaillante, absence de carte grise ou motorisation sensible) et repères visuels sur les listes.
+  • Sauvegarde de lots favoris, notes personnelles et export CSV.
 
-  1 seule licence Enchères Auto Pro débloque Interenchères Cote ET Alcopa Cote sur Firefox et Chrome.
+  Une seule licence Enchères Auto Pro débloque Interenchères Cote et Alcopa Cote sur Firefox et Chrome.
   ```
 - **Justifications des permissions (Chrome Web Store / AMO Review)** :
   - `storage` : stockage local des réglages, favoris, notes et licence.
