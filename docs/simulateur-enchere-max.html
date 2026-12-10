@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulateur Enchère Maximale &amp; Marge Nette VO (Alcopa &amp; Interenchères 2026)</title>
+  <meta name="description" content="Calculez votre enchère marteau maximale avant de lever la main sur Alcopa Auction ou Interenchères : frais TTC, travaux CT, transport et marge nette VO." />
+  <link rel="canonical" href="https://mbineau.github.io/cote-encheres-pro/simulateur-enchere-max.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Simulateur Enchère Maximale VO — Alcopa &amp; Interenchères 2026" />
+  <meta property="og:description" content="Inversez automatiquement les frais de vente Alcopa (14,40 % min 360 €) ou Interenchères (14,28 % judiciaire) pour connaître votre plafond exact d'enchère." />
+  <meta property="og:url" content="https://mbineau.github.io/cote-encheres-pro/simulateur-enchere-max.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Simulateur d'Enchère Maximale Alcopa & Interenchères",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "url": "https://mbineau.github.io/cote-encheres-pro/simulateur-enchere-max.html",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Comment calculer son enchère maximale sur Alcopa ou Interenchères ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Partez du prix de revente réaliste du véhicule, soustrayez votre marge nette souhaitée, le budget travaux/CT et les frais annexes (transport, carte grise), puis inversez les frais de vente TTC (14,40 % min. 360 € + Cirano/Live sur Alcopa, ou 14,28 % judiciaire + 72 € Live sur Interenchères) pour obtenir l'enchère marteau maximale."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle marge nette viser en achat-revente aux enchères auto ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les marchands VO visent généralement 15 % à 25 % de marge brute (ou 1 200 € à 2 500 € minimum) pour absorber les aléas mécaniques non visibles avant essai routier, le reconditionnement esthétique et la durée de stock."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">€</span>
+        <span>Enchères Auto <strong>Pro</strong></span>
+      </a>
+      <nav class="nav-links">
+        <a href="calculateur-frais-alcopa.html">Frais Alcopa</a>
+        <a href="calculateur-frais-interencheres.html">Frais Interenchères</a>
+        <a href="simulateur-enchere-max.html">Enchère Max</a>
+        <a href="guide-controle-technique-encheres.html">Barème CT</a>
+        <a href="moteurs-a-eviter-encheres.html">Moteurs à éviter</a>
+      </nav>
+      <a class="btn btn-sm btn-primary" href="index.html#installation">Installer (Chrome)</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom:32px">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Accueil</a> / <span>Simulateur Enchère Maximale &amp; Marge VO</span>
+        </div>
+        <h1>Simulateur d'enchère maximale (Alcopa &amp; Interenchères)</h1>
+        <p class="hero-sub">Entrez votre prix de revente réaliste, vos travaux CT et votre marge cible : le simulateur inverse automatiquement les frais d'adjudication TTC pour calculer le <strong>plafond marteau exact à ne jamais dépasser</strong>.</p>
+
+        <div class="calc-grid" data-calc="enchere-max">
+          <form class="calc-form" onsubmit="return false;">
+            <div class="field-row">
+              <div class="field">
+                <label for="sim-house">Salle &amp; régime de vente</label>
+                <select id="sim-house">
+                  <option value="alcopa_cirano">Alcopa — Frais en sus (14,40 % min 360 € + 225 € Cirano + 45 € Live)</option>
+                  <option value="alcopa_std">Alcopa — Frais en sus (14,40 % min 360 € + 140 € dossier + 45 € Live)</option>
+                  <option value="alcopa_flash">Alcopa Web Flash — Frais inclus (0 % en sus)</option>
+                  <option value="ie_jud">Interenchères — Judiciaire (14,28 % TTC + 72 € Live)</option>
+                  <option value="ie_vol">Interenchères — Volontaire (taux libre + 72 € Live)</option>
+                </select>
+              </div>
+              <div class="field" id="sim-vol-rate-wrap" style="display:none">
+                <label for="sim-vol-rate">Taux volontaire TTC (%)</label>
+                <input id="sim-vol-rate" type="number" min="0" max="30" step="0.1" value="18" />
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="sim-resale">Prix de revente estimé marché (€)</label>
+                <input id="sim-resale" type="number" min="500" step="100" value="11500" />
+              </div>
+              <div class="field">
+                <label for="sim-margin-pct">Marge nette cible (% du prix revente)</label>
+                <input id="sim-margin-pct" type="number" min="0" max="60" step="1" value="18" />
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="sim-repairs">Travaux CT + remise en état (€)</label>
+                <input id="sim-repairs" type="number" min="0" step="50" value="950" />
+              </div>
+              <div class="field">
+                <label for="sim-extra">Transport, nettoyage &amp; carte grise (€)</label>
+                <input id="sim-extra" type="number" min="0" step="50" value="350" />
+              </div>
+            </div>
+          </form>
+
+          <div class="calc-result">
+            <div class="result-main">
+              <small>Enchère marteau maximale conseillée</small>
+              <div class="result-big accent-txt" id="sim-max-bid">6 820 €</div>
+              <span class="muted" id="sim-bid-sub">Au-delà, votre marge nette passe sous l'objectif.</span>
+            </div>
+            <div class="result-lines">
+              <div class="result-line"><span>Prix de revente visé</span><strong id="sim-out-resale">11 500 €</strong></div>
+              <div class="result-line"><span>Frais de salle TTC estimés</span><strong id="sim-out-fees">1 252 €</strong></div>
+              <div class="result-line"><span>Travaux CT + frais annexes</span><strong id="sim-out-costs">1 300 €</strong></div>
+              <div class="result-line"><span>Coût total clé en main TTC</span><strong id="sim-out-total">9 372 €</strong></div>
+              <div class="result-line"><span>Marge nette estimée</span><strong id="sim-out-margin" style="color:#22c55e">+2 128 € (18,5 %)</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Automatisez ce calcul directement sur chaque fiche Alcopa &amp; Interenchères</h2>
+        <div class="cta-banner">
+          <div>
+            <h3>Plus besoin de copier-coller vos chiffres avant que le marteau tombe</h3>
+            <p class="muted" style="margin:4px 0 0">Nos extensions Chrome / Edge / Brave récupèrent automatiquement la cote marché multi-sources, les frais exacts et les défauts du CT PDF.</p>
+            <p class="store-status-note"><strong>Chrome / Edge / Brave : disponible (gratuit 5 estimations/jour)</strong> · Firefox AMO en cours de validation</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/mlamofagacifmgneconlpbaffkcfhhjm" target="_blank" rel="noopener noreferrer">Alcopa Cote (Chrome)</a>
+            <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/apgkmepocdjngagpkhhhkedlfpaegceg" target="_blank" rel="noopener noreferrer">Interenchères Cote (Chrome)</a>
+            <a class="btn btn-ghost btn-sm" href="guide-controle-technique-encheres.html">Barème CT Pro vs DIY →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Enchères Auto Pro — Outil indépendant non affilié à Alcopa Auction ou Interenchères.</span>
+      <div class="footer-links">
+        <a href="calculateur-frais-alcopa.html">Calculateur Alcopa</a>
+        <a href="calculateur-frais-interencheres.html">Calculateur Interenchères</a>
+        <a href="guide-controle-technique-encheres.html">Barème CT</a>
+        <a href="moteurs-a-eviter-encheres.html">Moteurs à éviter</a>
+        <a href="privacy.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const fmt = (n) => Math.round(n).toLocaleString('fr-FR') + ' €';
+      const houseEl = document.getElementById('sim-house');
+      const volWrap = document.getElementById('sim-vol-rate-wrap');
+      const volRateEl = document.getElementById('sim-vol-rate');
+      const resaleEl = document.getElementById('sim-resale');
+      const marginEl = document.getElementById('sim-margin-pct');
+      const repairsEl = document.getElementById('sim-repairs');
+      const extraEl = document.getElementById('sim-extra');
+
+      function computeFees(bid, house, volRate) {
+        if (bid <= 0) return 0;
+        if (house === 'alcopa_flash') return 0;
+        if (house === 'alcopa_cirano') return Math.max(360, bid * 0.144) + 225 + 45;
+        if (house === 'alcopa_std') return Math.max(360, bid * 0.144) + 140 + 45;
+        if (house === 'ie_jud') return bid * 0.1428 + 72;
+        return bid * (volRate / 100) + 72;
+      }
+
+      function invertMaxBid(budgetForCarAndFees, house, volRate) {
+        if (budgetForCarAndFees <= 0) return 0;
+        if (house === 'alcopa_flash') return Math.floor(budgetForCarAndFees / 10) * 10;
+        let lo = 0;
+        let hi = budgetForCarAndFees;
+        for (let i = 0; i < 32; i++) {
+          const mid = (lo + hi) / 2;
+          if (mid + computeFees(mid, house, volRate) <= budgetForCarAndFees) {
+            lo = mid;
+          } else {
+            hi = mid;
+          }
+        }
+        return Math.max(0, Math.floor(lo / 10) * 10);
+      }
+
+      function update() {
+        const house = houseEl.value;
+        volWrap.style.display = house === 'ie_vol' ? '' : 'none';
+        const volRate = Math.max(0, Number(volRateEl.value) || 0);
+        const resale = Math.max(0, Number(resaleEl.value) || 0);
+        const marginPct = Math.max(0, Number(marginEl.value) || 0);
+        const repairs = Math.max(0, Number(repairsEl.value) || 0);
+        const extra = Math.max(0, Number(extraEl.value) || 0);
+
+        const targetMarginEur = resale * (marginPct / 100);
+        const budget = resale - targetMarginEur - repairs - extra;
+        const maxBid = invertMaxBid(budget, house, volRate);
+        const fees = computeFees(maxBid, house, volRate);
+        const totalCost = maxBid + fees + repairs + extra;
+        const realMargin = resale - totalCost;
+        const realPct = resale > 0 ? ((realMargin / resale) * 100).toFixed(1) : '0.0';
+
+        document.getElementById('sim-max-bid').textContent = maxBid > 0 ? fmt(maxBid) : 'Non rentable';
+        document.getElementById('sim-bid-sub').textContent =
+          maxBid > 0
+            ? 'Arrondi au palier de 10 € inférieur pour sécuriser votre marge.'
+            : 'Les travaux et frais dépassent la valeur de revente avec cette marge.';
+        document.getElementById('sim-out-resale').textContent = fmt(resale);
+        document.getElementById('sim-out-fees').textContent = fmt(fees);
+        document.getElementById('sim-out-costs').textContent = fmt(repairs + extra);
+        document.getElementById('sim-out-total').textContent = fmt(totalCost);
+        const marginOut = document.getElementById('sim-out-margin');
+        marginOut.textContent = `${realMargin >= 0 ? '+' : ''}${fmt(realMargin)} (${realPct} %)`;
+        marginOut.style.color = realMargin >= 0 ? '#22c55e' : '#ef4444';
+      }
+
+      [houseEl, volRateEl, resaleEl, marginEl, repairsEl, extraEl].forEach((el) => {
+        el.addEventListener('input', update);
+        el.addEventListener('change', update);
+      });
+      update();
+    })();
+  </script>
+  <script src="analytics.js" defer></script>
+</body>
+</html>

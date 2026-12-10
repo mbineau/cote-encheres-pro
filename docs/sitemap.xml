@@ -20,9 +20,21 @@
   </url>
   <url>
     <loc>https://mbineau.github.io/cote-encheres-pro/moteurs-a-eviter-encheres.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mbineau.github.io/cote-encheres-pro/simulateur-enchere-max.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mbineau.github.io/cote-encheres-pro/guide-controle-technique-encheres.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mbineau.github.io/cote-encheres-pro/privacy.html</loc>

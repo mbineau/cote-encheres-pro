@@ -40,6 +40,8 @@ SITE_PATHS = [
     "",
     "calculateur-frais-alcopa.html",
     "calculateur-frais-interencheres.html",
+    "simulateur-enchere-max.html",
+    "guide-controle-technique-encheres.html",
     "moteurs-a-eviter-encheres.html",
     "privacy.html",
     "cgv.html",
