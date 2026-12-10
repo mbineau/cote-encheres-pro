@@ -1,9 +1,8 @@
 (function () {
   'use strict';
 
-  // Renseignez votre identifiant GoatCounter gratuit (ex: 'encheresautopro') pour activer
-  // le suivi d'audience sans cookies ni bandeau RGPD. Vide = 0 requête externe.
-  const GOATCOUNTER_SITE = '';
+  // Identifiant GoatCounter actif (suivi d'audience sans cookies ni bandeau RGPD).
+  const GOATCOUNTER_SITE = 'mbineau';
 
   function trackEvent(path, title) {
     if (!GOATCOUNTER_SITE) return;
