@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frais Enchères Auto : Judiciaire 14,28% vs Volontaire</title>
+  <meta name="description" content="Différence entre vente judiciaire (14,28 % TTC réglementé) et vente volontaire (18 % à 24 % TTC) sur Interenchères : comparateur instantané, TVA, garanties et risques." />
+  <link rel="canonical" href="https://mbineau.github.io/cote-encheres-pro/frais-encheres-judiciaire-volontaire.html" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Vente Judiciaire (14,28 %) vs Volontaire aux Enchères Auto" />
+  <meta property="og:description" content="Comparez en 1 clic l'écart de frais TTC entre une vente judiciaire réglementée et une vente volontaire sur Interenchères." />
+  <meta property="og:url" content="https://mbineau.github.io/cote-encheres-pro/frais-encheres-judiciaire-volontaire.html" />
+  <meta property="og:image" content="https://mbineau.github.io/cote-encheres-pro/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://mbineau.github.io/cote-encheres-pro/" },
+          { "@type": "ListItem", "position": 2, "name": "Judiciaire vs Volontaire", "item": "https://mbineau.github.io/cote-encheres-pro/frais-encheres-judiciaire-volontaire.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quel est le taux exact des frais en vente judiciaire automobile ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En France, les honoraires acheteur d'une vente aux enchères judiciaire sont fixés par arrêté (Code de commerce) à 11,90 % HT, soit 14,28 % TTC (TVA à 20 %), auxquels peuvent s'ajouter les frais Interenchères Live (généralement 72 € TTC pour un véhicule)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Pourquoi les frais en vente volontaire sont-ils plus élevés ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En vente volontaire, chaque maison de ventes fixe librement son barème d'honoraires (souvent entre 15 % et 24 % TTC selon les études, parfois avec un minimum forfaitaire de 350 € à 600 € TTC), ainsi que d'éventuels frais de dossier ou de contrôle technique."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Y a-t-il une garantie contre les vices cachés en vente judiciaire ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non. L'article 1649 du Code civil exclut expressément la garantie des vices cachés pour les ventes faites par autorité de justice (ventes judiciaires). Il faut donc inspecter le CT, l'état réel et garder une marge de sécurité plus large."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">€</span>
+        <span>Enchères Auto <strong>Pro</strong></span>
+      </a>
+      <nav class="nav-links">
+        <a href="calculateur-frais-alcopa.html">Frais Alcopa</a>
+        <a href="calculateur-frais-interencheres.html">Frais Interenchères</a>
+        <a href="simulateur-enchere-max.html">Enchère Max</a>
+        <a href="guide-controle-technique-encheres.html">Barème CT</a>
+        <a href="moteurs-a-eviter-encheres.html">Moteurs à éviter</a>
+      </nav>
+      <a class="btn btn-sm btn-primary" href="index.html#installation">Installer (Chrome)</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom:32px">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Accueil</a> / <span>Frais Enchères Judiciaire vs Volontaire</span>
+        </div>
+        <h1>Enchères auto : Judiciaire (14,28 % TTC) vs Volontaire — combien payez-vous vraiment ?</h1>
+        <p class="hero-sub">Sur Interenchères, un même véhicule adjugé 8 000 € peut coûter jusqu'à <strong>800 € de plus</strong> selon qu'il passe en vente judiciaire réglementée ou en vente volontaire. Comparez instantanément les 2 régimes.</p>
+
+        <div class="calc-grid" data-calc="jud-vs-vol">
+          <form class="calc-form" onsubmit="return false;">
+            <div class="field-row">
+              <div class="field">
+                <label for="jv-bid">Prix d'adjudication marteau (€)</label>
+                <input id="jv-bid" type="number" min="100" step="250" value="8000" />
+              </div>
+              <div class="field">
+                <label for="jv-vol-rate">Taux vente volontaire de l'étude (% TTC)</label>
+                <input id="jv-vol-rate" type="number" min="10" max="30" step="0.5" value="20" />
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="jv-live">Enchère via Interenchères Live</label>
+                <select id="jv-live">
+                  <option value="72" selected>Oui — Live véhicules (+72 € TTC)</option>
+                  <option value="0">Non — En salle (0 €)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="jv-dossier">Frais de dossier / CT éventuels (€)</label>
+                <input id="jv-dossier" type="number" min="0" step="10" value="0" />
+              </div>
+            </div>
+          </form>
+
+          <div class="calc-result">
+            <div class="result-main">
+              <small>Écart de coût TTC (Volontaire vs Judiciaire)</small>
+              <div class="big-price" id="jv-diff">+458 €</div>
+            </div>
+            <div class="result-lines">
+              <div><span>Total Vente Judiciaire (14,28 % + Live)</span><strong id="jv-jud-total">9 214 €</strong></div>
+              <div><span>Total Vente Volontaire (taux étude + Live)</span><strong id="jv-vol-total">9 672 €</strong></div>
+              <div><span>Frais Judiciaire seuls</span><strong id="jv-jud-fees">1 214 €</strong></div>
+              <div><span>Frais Volontaire seuls</span><strong id="jv-vol-fees">1 672 €</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Toutes les différences juridiques &amp; pratiques (Judiciaire vs Volontaire)</h2>
+        <div class="table-wrap" style="margin-top:16px;">
+          <table class="seo-table">
+            <thead>
+              <tr>
+                <th>Critère</th>
+                <th>Vente Judiciaire</th>
+                <th>Vente Volontaire</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Honoraires acheteur TTC</strong></td>
+                <td><strong>14,28 % TTC réglementés</strong> (11,90 % HT, tarif légal identique partout en France).</td>
+                <td>Libres selon l'étude : souvent <strong>15 % à 24 % TTC</strong> (parfois avec minimum forfaitaire 350–600 €).</td>
+              </tr>
+              <tr>
+                <td><strong>Origine des véhicules</strong></td>
+                <td>Liquidations judiciaires, saisies, successions vacantes, décisions de justice.</td>
+                <td>Flottes entreprises, retours LLD/LOA, reprises concessions, particuliers vendeurs.</td>
+              </tr>
+              <tr>
+                <td><strong>Garantie vices cachés</strong></td>
+                <td><strong>Exclue par la loi</strong> (art. 1649 du Code civil). Risque assumé à 100 % par l'acheteur.</td>
+                <td>Régime de droit commun selon qualité du vendeur (pro vs particulier) et conditions de vente.</td>
+              </tr>
+              <tr>
+                <td><strong>Contrôle Technique (CT)</strong></td>
+                <td>Souvent <strong>absent, expiré ou non roulant</strong> (véhicules saisis sans clés ou immobilisés).</td>
+                <td>Généralement présent en PDF avant la vente (sauf mention « vendu sans CT / pour pros »).</td>
+              </tr>
+              <tr>
+                <td><strong>Carte grise &amp; gages</strong></td>
+                <td>Délai de levée de gage parfois de 2 à 6 semaines via le commissaire de justice.</td>
+                <td>Documents généralement remis sous quelques jours après encaissement du virement.</td>
+              </tr>
+              <tr>
+                <td><strong>Stratégie d'achat conseillée</strong></td>
+                <td>Exiger une décote forte (25–40 % sous la cote) pour absorber l'aléa mécanique et administratif.</td>
+                <td>Plus prévisible : chiffrer précisément frais + CT PDF et viser une décote nette de 15–25 %.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Outils &amp; guides complémentaires</h2>
+        <div class="cards-3" style="margin-top:16px;">
+          <article class="card">
+            <h3>Calculateur Frais Interenchères</h3>
+            <p>Calculez votre prix total TTC exact et votre plafond d'enchère marteau.</p>
+            <a class="tool-link" href="calculateur-frais-interencheres.html">Ouvrir le calculateur →</a>
+          </article>
+          <article class="card">
+            <h3>Carte Grise après Enchères</h3>
+            <p>Dossier ANTS complet, levée de gage judiciaire et achat sans Contrôle Technique.</p>
+            <a class="tool-link" href="carte-grise-voiture-encheres.html">Lire le guide carte grise →</a>
+          </article>
+          <article class="card">
+            <h3>Barème CT 2026 (Pro vs DIY)</h3>
+            <p>Chiffrez les 16 défauts majeurs les plus courants avant de fixer votre enchère.</p>
+            <a class="tool-link" href="guide-controle-technique-encheres.html">Voir le barème CT →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h3>Détectez automatiquement Judiciaire vs Volontaire sur Interenchères</h3>
+            <p class="muted" style="margin:4px 0 0">L'extension <strong>Interenchères Cote</strong> détecte le régime de la vente, applique les bons frais TTC, lit le PDF du Contrôle Technique et calcule la cote occasion en direct.</p>
+            <p class="store-status-note"><strong>Chrome / Edge / Brave : disponible gratuitement</strong> · Firefox AMO en validation</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/apgkmepocdjngagpkhhhkedlfpaegceg" target="_blank" rel="noopener noreferrer">Installer Interenchères Cote (Chrome)</a>
+            <a class="btn btn-ghost btn-sm" href="calculateur-frais-interencheres.html">Calculateur Interenchères →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Enchères Auto Pro — Outil indépendant non affilié à Alcopa Auction ou Interenchères.</span>
+      <div class="footer-links">
+        <a href="calculateur-frais-alcopa.html">Frais Alcopa</a>
+        <a href="calculateur-frais-interencheres.html">Frais Interenchères</a>
+        <a href="guide-acheter-voiture-alcopa.html">Guide Alcopa</a>
+        <a href="comparatif-encheres-auto-france.html">Comparatif Plateformes</a>
+        <a href="carte-grise-voiture-encheres.html">Carte Grise</a>
+        <a href="privacy.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const fmt = (n) => Math.round(n).toLocaleString('fr-FR') + ' €';
+      function update() {
+        const bid = Math.max(0, Number(document.getElementById('jv-bid').value) || 0);
+        const volRate = Math.max(0, Number(document.getElementById('jv-vol-rate').value) || 0) / 100;
+        const live = Math.max(0, Number(document.getElementById('jv-live').value) || 0);
+        const dossier = Math.max(0, Number(document.getElementById('jv-dossier').value) || 0);
+        const judFees = bid * 0.1428 + live + dossier;
+        const volFees = bid * volRate + live + dossier;
+        const diff = volFees - judFees;
+        document.getElementById('jv-jud-total').textContent = fmt(bid + judFees);
+        document.getElementById('jv-vol-total').textContent = fmt(bid + volFees);
+        document.getElementById('jv-jud-fees').textContent = fmt(judFees);
+        document.getElementById('jv-vol-fees').textContent = fmt(volFees);
+        document.getElementById('jv-diff').textContent = (diff >= 0 ? '+' : '−') + fmt(Math.abs(diff));
+      }
+      ['jv-bid', 'jv-vol-rate', 'jv-live', 'jv-dossier'].forEach((id) => {
+        document.getElementById(id)?.addEventListener('input', update);
+        document.getElementById(id)?.addEventListener('change', update);
+      });
+      update();
+    })();
+  </script>
+  <script src="analytics.js" defer></script>
+</body>
+</html>
